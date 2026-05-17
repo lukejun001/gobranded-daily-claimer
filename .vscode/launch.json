@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Daily Claimer",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/daily_claimer.py",
+      "console": "integratedTerminal",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}

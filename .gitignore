@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Credentials — never commit the real .env
+.env
+
+# Playwright browser cache
+playwright/.local-browsers/
+
+# macOS
+.DS_Store
+
+# Java/Maven leftovers
+target/
+*.iml
+.idea/
